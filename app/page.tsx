@@ -1,11 +1,5 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import { localSite, siteCategories } from "../data/sites";
-
-export const metadata: Metadata = {
-  title: "Toolfolio | My everyday tools",
-  description: "My personal collection of everyday websites and tools.",
-};
 
 export default function Home() {
   return (
