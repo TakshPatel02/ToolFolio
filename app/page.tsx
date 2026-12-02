@@ -101,6 +101,19 @@ export default function Home() {
             ))}
           </div>
         </section>
+
+        <footer className="flex items-center justify-between gap-4 px-5 py-5 text-xs text-muted sm:px-7">
+          <span>Toolfolio</span>
+          <a
+            href="https://takshpatel.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex items-center gap-1.5 transition-colors hover:text-accent"
+          >
+            Created by Taksh Patel
+            <ArrowUpRight className="size-3 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          </a>
+        </footer>
       </div>
     </main>
   );
