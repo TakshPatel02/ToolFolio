@@ -33,6 +33,34 @@ body {
   font-weight: 300;
 }
 
+html {
+  scrollbar-color: #c9c8c0 var(--background);
+  scrollbar-width: thin;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+html::-webkit-scrollbar-track,
+body::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+html::-webkit-scrollbar-thumb,
+body::-webkit-scrollbar-thumb {
+  border: 1px solid var(--background);
+  border-radius: 999px;
+  background: #c9c8c0;
+}
+
+html::-webkit-scrollbar-thumb:hover,
+body::-webkit-scrollbar-thumb:hover {
+  background: #a9a89f;
+}
+
 ::selection {
   background: var(--selection);
   color: var(--foreground);
