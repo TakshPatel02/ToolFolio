@@ -58,7 +58,7 @@ export default function Home() {
             My collections
           </h2>
 
-          <div className="grid grid-cols-1 gap-px border-x border-b border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-px border-b border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
             {siteCategories.map((category, index) => (
               <section
                 key={category.name}
