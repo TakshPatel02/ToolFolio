@@ -26,6 +26,17 @@
   --font-mono: var(--font-geist-mono);
 }
 
+.hatched-cell {
+  background-color: var(--surface);
+  background-image: repeating-linear-gradient(
+    135deg,
+    var(--surface) 0,
+    var(--surface) 5px,
+    #e1dfd7 5px,
+    #e1dfd7 6px
+  );
+}
+
 body {
   background: var(--background);
   color: var(--foreground);

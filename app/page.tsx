@@ -93,6 +93,8 @@ export default function Home() {
                 </ul>
               </section>
             ))}
+            <div aria-hidden="true" className="hatched-cell hidden lg:block" />
+            <div aria-hidden="true" className="hatched-cell hidden lg:block" />
           </div>
         </section>
 
