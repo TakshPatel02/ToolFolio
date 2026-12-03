@@ -22,7 +22,7 @@ export default function Home() {
             href={localSite.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="group flex w-full max-w-[250px] items-center gap-3 border border-accent/25 bg-accent/5 px-3 py-2.5 transition-colors hover:bg-accent/10"
+            className="group flex w-full max-w-62.5 items-center gap-3 border border-accent/25 bg-accent/5 px-3 py-2.5 transition-colors hover:bg-accent/10"
           >
             <Image
               src={getFaviconUrl(localSite.url)}
@@ -81,7 +81,7 @@ export default function Home() {
                           width={18}
                           height={18}
                           unoptimized
-                          className="size-[18px] shrink-0 object-contain"
+                          className="size-4.5 shrink-0 object-contain"
                         />
                         <span className="min-w-0 flex-1 truncate">
                           {site.name}
