@@ -20,6 +20,8 @@ export const siteCategories: SiteCategory[] = [
       { name: "ChatGPT", url: "https://chatgpt.com/" },
       { name: "Claude", url: "https://claude.ai/" },
       { name: "Gemini", url: "https://gemini.google.com/" },
+      { name: "Skills.sh", url: "https://www.skills.sh/" },
+      { name: "Stitch", url: "https://stitch.google.com/" },
     ],
   },
   {
@@ -28,7 +30,15 @@ export const siteCategories: SiteCategory[] = [
       { name: "Next.js", url: "https://nextjs.org/" },
       { name: "SQLBolt", url: "https://sqlbolt.com/" },
       { name: "ChaiCode Labs", url: "https://labs.chaicode.com/" },
-      { name: "Masterji", url: "https://masterji.co/" },
+      { name: "Soloheads", url: "https://www.soloheads.com/" },
+    ],
+  },
+  {
+    name: "Inspiration",
+    sites: [
+      { name: "Pinterest", url: "https://in.pinterest.com/" },
+      { name: "Design Spells", url: "https://designspells.com/" },
+      { name: "Vibrant", url: "https://vibrant.design/" },
     ],
   },
   {
@@ -40,12 +50,21 @@ export const siteCategories: SiteCategory[] = [
     ],
   },
   {
-    name: "Design & UI",
+    name: "Components & UI",
     sites: [
       { name: "React Bits", url: "https://www.reactbits.dev/" },
-      { name: "Best Free Fonts", url: "https://bestfreefonts.com/" },
+      { name: "Fancy Components", url: "https://www.fancycomponents.dev/" },
+      { name: "Number Flow", url: "https://number-flow.barvian.me/" },
+      { name: "shadcn/ui", url: "https://ui.shadcn.com/" },
       { name: "OriginKit", url: "https://www.originkit.dev/" },
       { name: "Bigjpg", url: "https://bigjpg.com/" },
+    ],
+  },
+  {
+    name: "Fonts",
+    sites: [
+      { name: "Best Free Fonts", url: "https://bestfreefonts.com/" },
+      { name: "Google Fonts", url: "https://fonts.google.com/" },
     ],
   },
   {
@@ -58,8 +77,14 @@ export const siteCategories: SiteCategory[] = [
   {
     name: "My Projects",
     sites: [
-      { name: "Shipyard FM", url: "https://shipyard-fm.vercel.app/" },
-      { name: "Keiko Log", url: "https://keiko-log.vercel.app/" },
+      {
+        name: "Shipyard FM (custom music player)",
+        url: "https://shipyard-fm.vercel.app/",
+      },
+      {
+        name: "Keiko Log (playlist tracker)",
+        url: "https://keiko-log.vercel.app/",
+      },
     ],
   },
   {
@@ -71,6 +96,7 @@ export const siteCategories: SiteCategory[] = [
     sites: [
       { name: "X", url: "https://x.com/" },
       { name: "LinkedIn", url: "https://www.linkedin.com/in/" },
+      { name: "Masterji", url: "https://masterji.co/" },
     ],
   },
 ];
