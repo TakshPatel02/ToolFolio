@@ -57,6 +57,7 @@ export const siteCategories: SiteCategory[] = [
       { name: "Number Flow", url: "https://number-flow.barvian.me/" },
       { name: "shadcn/ui", url: "https://ui.shadcn.com/" },
       { name: "OriginKit", url: "https://www.originkit.dev/" },
+      { name: "Canvas UI", url: "https://canvasui.dev/" },
       { name: "Bigjpg", url: "https://bigjpg.com/" },
     ],
   },
