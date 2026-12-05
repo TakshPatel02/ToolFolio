@@ -11,6 +11,25 @@
   --accent: #68735d;
   --accent-foreground: #ffffff;
   --selection: #dce2d4;
+  --hatch-line: #e1dfd7;
+  --scrollbar-thumb: #d0cfc7;
+  --scrollbar-thumb-hover: #aaa99f;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #0b0b0b;
+  --foreground: #f0f0f0;
+  --surface: #101010;
+  --surface-muted: #191919;
+  --muted: #999999;
+  --border: #252525;
+  --accent: #d0d0d0;
+  --accent-foreground: #101010;
+  --selection: #333333;
+  --hatch-line: #252525;
+  --scrollbar-thumb: #555555;
+  --scrollbar-thumb-hover: #777777;
 }
 
 @theme inline {
@@ -32,8 +51,8 @@
     135deg,
     var(--surface) 0,
     var(--surface) 5px,
-    #e1dfd7 5px,
-    #e1dfd7 6px
+    var(--hatch-line) 5px,
+    var(--hatch-line) 6px
   );
 }
 
@@ -45,7 +64,7 @@ body {
 }
 
 * {
-  scrollbar-color: #c9c8c0 var(--background);
+  scrollbar-color: var(--scrollbar-thumb) var(--background);
   scrollbar-width: thin;
 }
 
@@ -60,11 +79,11 @@ body {
 
 *::-webkit-scrollbar-thumb {
   border-radius: 999px;
-  background: #d0cfc7;
+  background: var(--scrollbar-thumb);
 }
 
 *::-webkit-scrollbar-thumb:hover {
-  background: #aaa99f;
+  background: var(--scrollbar-thumb-hover);
 }
 
 ::selection {

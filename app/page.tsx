@@ -1,17 +1,21 @@
 import Image from "next/image";
 import { localSite, siteCategories } from "../data/sites";
+import ThemeToggle from "./theme-toggle";
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-background px-5 text-foreground sm:px-0">
       <div className="mx-auto min-h-screen w-full max-w-250 border-x border-border bg-surface">
-        <header className="border-b border-border px-5 py-8 sm:px-7 sm:py-10">
-          <h1 className="text-4xl font-medium leading-tight tracking-tight sm:text-5xl">
-            Toolfolio<span className="text-accent">.</span>
-          </h1>
-          <p className="mt-3 max-w-xl text-base leading-7 text-muted">
-            My everyday tools for making, learning, and getting things done.
-          </p>
+        <header className="flex items-start justify-between gap-5 border-b border-border px-5 py-8 sm:px-7 sm:py-10">
+          <div>
+            <h1 className="text-4xl font-medium leading-tight tracking-tight sm:text-5xl">
+              Toolfolio<span className="text-accent">.</span>
+            </h1>
+            <p className="mt-3 max-w-xl text-base leading-7 text-muted">
+              My everyday tools for making, learning, and getting things done.
+            </p>
+          </div>
+          <ThemeToggle />
         </header>
 
         <section

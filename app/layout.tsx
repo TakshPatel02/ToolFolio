@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 const bricolageGrotesque = Bricolage_Grotesque({
@@ -23,7 +24,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       className={`${bricolageGrotesque.variable} ${geistMono.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
+      <head>
+        <Script id="theme-preference" strategy="beforeInteractive">
+          {`document.documentElement.dataset.theme = localStorage.getItem("toolfolio-theme") === "dark" ? "dark" : "light";`}
+        </Script>
+      </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
