@@ -58,8 +58,12 @@ export const siteCategories: SiteCategory[] = [
       { name: "shadcn/ui", url: "https://ui.shadcn.com/" },
       { name: "OriginKit", url: "https://www.originkit.dev/" },
       { name: "Canvas UI", url: "https://canvasui.dev/" },
-      { name: "Bigjpg", url: "https://bigjpg.com/" },
+      { name: "21st.dev", url: "https://21st.dev/" },
     ],
+  },
+  {
+    name: "Image Tools",
+    sites: [{ name: "Bigjpg", url: "https://bigjpg.com/" }],
   },
   {
     name: "Fonts",
