@@ -15,6 +15,18 @@ export const localSite: Site = {
 
 export const siteCategories: SiteCategory[] = [
   {
+    name: "Components & UI",
+    sites: [
+      { name: "React Bits", url: "https://www.reactbits.dev/" },
+      { name: "Fancy Components", url: "https://www.fancycomponents.dev/" },
+      { name: "Number Flow", url: "https://number-flow.barvian.me/" },
+      { name: "shadcn/ui", url: "https://ui.shadcn.com/" },
+      { name: "OriginKit", url: "https://www.originkit.dev/" },
+      { name: "Canvas UI", url: "https://canvasui.dev/" },
+      { name: "21st.dev", url: "https://21st.dev/" },
+    ],
+  },
+  {
     name: "AI & Assistants",
     sites: [
       { name: "ChatGPT", url: "https://chatgpt.com/" },
@@ -47,18 +59,6 @@ export const siteCategories: SiteCategory[] = [
       { name: "Excalidraw", url: "https://excalidraw.com/" },
       { name: "tldraw", url: "https://www.tldraw.com/" },
       { name: "Jojo Pen", url: "https://jojopen.com/" },
-    ],
-  },
-  {
-    name: "Components & UI",
-    sites: [
-      { name: "React Bits", url: "https://www.reactbits.dev/" },
-      { name: "Fancy Components", url: "https://www.fancycomponents.dev/" },
-      { name: "Number Flow", url: "https://number-flow.barvian.me/" },
-      { name: "shadcn/ui", url: "https://ui.shadcn.com/" },
-      { name: "OriginKit", url: "https://www.originkit.dev/" },
-      { name: "Canvas UI", url: "https://canvasui.dev/" },
-      { name: "21st.dev", url: "https://21st.dev/" },
     ],
   },
   {

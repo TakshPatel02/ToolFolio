@@ -61,7 +61,9 @@ export default function Home() {
               <section
                 key={category.name}
                 aria-labelledby={`category-${index}`}
-                className="bg-surface px-4 py-4 sm:px-5 sm:py-5"
+                className={`bg-surface px-4 py-4 sm:px-5 sm:py-5 ${
+                  category.name === "Components & UI" ? "lg:row-span-2" : ""
+                }`}
               >
                 <h3
                   id={`category-${index}`}
@@ -97,8 +99,6 @@ export default function Home() {
                 </ul>
               </section>
             ))}
-            <div aria-hidden="true" className="hatched-cell hidden lg:block" />
-            <div aria-hidden="true" className="hatched-cell hidden lg:block" />
           </div>
         </section>
 
