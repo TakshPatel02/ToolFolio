@@ -24,6 +24,7 @@ export const siteCategories: SiteCategory[] = [
       { name: "OriginKit", url: "https://www.originkit.dev/" },
       { name: "Canvas UI", url: "https://canvasui.dev/" },
       { name: "21st.dev", url: "https://21st.dev/" },
+      { name: "Framer University", url: "https://framer.university/resources" }
     ],
   },
   {
