@@ -54,6 +54,7 @@ export const siteCategories: SiteCategory[] = [
       { name: "Vibrant", url: "https://vibrant.design/" },
       { name: "Wall of Portfolios", url: "https://www.wallofportfolios.in/" },
       { name: "Footer.design", url: "https://www.footer.design/" },
+      { name: "Navbar Gallery", url: "https://navbar.gallery/" },
     ],
   },
   {
