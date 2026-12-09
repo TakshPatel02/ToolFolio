@@ -52,6 +52,7 @@ export const siteCategories: SiteCategory[] = [
       { name: "Pinterest", url: "https://in.pinterest.com/" },
       { name: "Design Spells", url: "https://designspells.com/" },
       { name: "Vibrant", url: "https://vibrant.design/" },
+      { name: "Wall of Portfolios", url: "https://www.wallofportfolios.in/" },
     ],
   },
   {
