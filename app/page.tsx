@@ -62,7 +62,10 @@ export default function Home() {
                 key={category.name}
                 aria-labelledby={`category-${index}`}
                 className={`bg-surface px-4 py-4 sm:px-5 sm:py-5 ${
-                  category.name === "Components & UI" ? "lg:row-span-2" : ""
+                  category.name === "Components & UI" ||
+                  category.name === "Inspiration"
+                    ? "lg:row-span-2"
+                    : ""
                 }`}
               >
                 <h3

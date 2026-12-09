@@ -28,6 +28,18 @@ export const siteCategories: SiteCategory[] = [
     ],
   },
   {
+    name: "Inspiration",
+    sites: [
+      { name: "Pinterest", url: "https://in.pinterest.com/" },
+      { name: "Design Spells", url: "https://designspells.com/" },
+      { name: "Vibrant", url: "https://vibrant.design/" },
+      { name: "Wall of Portfolios", url: "https://www.wallofportfolios.in/" },
+      { name: "Footer.design", url: "https://www.footer.design/" },
+      { name: "Navbar Gallery", url: "https://navbar.gallery/" },
+      { name: "Cosmos", url: "https://www.cosmos.so/" },
+    ],
+  },
+  {
     name: "AI & Assistants",
     sites: [
       { name: "ChatGPT", url: "https://chatgpt.com/" },
@@ -44,18 +56,6 @@ export const siteCategories: SiteCategory[] = [
       { name: "SQLBolt", url: "https://sqlbolt.com/" },
       { name: "ChaiCode Labs", url: "https://labs.chaicode.com/" },
       { name: "Soloheads", url: "https://www.soloheads.com/" },
-    ],
-  },
-  {
-    name: "Inspiration",
-    sites: [
-      { name: "Pinterest", url: "https://in.pinterest.com/" },
-      { name: "Design Spells", url: "https://designspells.com/" },
-      { name: "Vibrant", url: "https://vibrant.design/" },
-      { name: "Wall of Portfolios", url: "https://www.wallofportfolios.in/" },
-      { name: "Footer.design", url: "https://www.footer.design/" },
-      { name: "Navbar Gallery", url: "https://navbar.gallery/" },
-      { name: "Cosmos", url: "https://www.cosmos.so/" },
     ],
   },
   {
